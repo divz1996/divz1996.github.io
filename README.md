@@ -2,7 +2,7 @@
 
 Personal portfolio website showcasing my data analytics, reporting and consulting work.
 
-**Live site:** [divz1996.github.io](https://divz1996.github.io)
+**Live site:**[https://divz1996.github.io](https://divz1996.github.io/)
 
 ## What's inside
 - **About and Services:** who I am and what I offer.
