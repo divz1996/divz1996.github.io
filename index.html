@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    
+
+</head>
+<body>
+
+    <div class="scroll-up-button">
+        <i class="fas fa-angle-up"></i>
+    </div>
+
+    <nav class="navbar">
+        <div class="max-width">
+            <div class="logo"><a href="#">Portfo<span>lio.</span></a></div>
+            <ul class="menu">
+                <li><a href="#home" class="menu-button">Home</a></li>
+                <li><a href="#about" class="menu-button">About</a></li>
+                <li><a href="#services" class="menu-button">Services</a></li>
+                <li><a href="#experience" class="menu-button">Experience</a></li>
+                <li><a href="#projects" class="menu-button">Projects</a></li>
+                <!-- <li><a href="#achievements" class="menu-button">Achievements</a></li> -->
+                <li><a href="#blog" class="menu-button">Blog</a></li>
+                <!-- <li><a href="#teams" class="menu-button">Teams</a></li> -->
+                <li><a href="#contact" class="menu-button">Contact</a></li>
+            </ul>
+            <div class="menu-button">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div> 
+    </nav>
+
+    <!-- Home Section Start -->
+    <section class="home" id="home">
+        <div class="max-width">
+            <div class="home-content">
+                <div class="text-1">Hello, my name is</div>
+                <div class="text-2">Divyansh Dubey</div>
+                <div class="text-3">And I'm a <span class="typing"></span></div>
+                <a href="#contact">Let's talk!</a>
+                <div class="orgs">
+                    <ul>
+                        <li><span class="lb"><img src="images/logos/molson.png" alt="" onerror="this.remove()"></span>Molson Coors</li>
+                        <li><span class="lb"><img src="images/logos/ibm.png" alt="" onerror="this.remove()"></span>IBM</li>
+                        <li><span class="lb"><img src="images/logos/bath.png" alt="" onerror="this.remove()"></span>University of Bath</li>
+                        <li><span class="lb"><img src="images/logos/carnival.png" alt="" onerror="this.remove()"></span>Carnival UK</li>
+                        <li><span class="lb"><img src="images/logos/iim.png" alt="" onerror="this.remove()"></span>IIM Indore</li>
+                        <li><span class="lb"><img src="images/logos/pepcoding.png" alt="" onerror="this.remove()"></span>Pepcoding</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section Start -->
+
+    <section class="about" id="about">
+        <div class="max-width">
+            <h2 class="title">About me</h2>
+            <div class="about-content">
+                <div class="column left">
+                    <img src="images/profile.png" alt="">
+                </div>
+                <div class="column right">
+                    <div class="text">
+                        I'm Divyansh and I'm a <span class="typing-2"></span>
+                    </div>
+                    <p>I am fascinated by data, insights and decision-making, and I want to work where all three meet. I am curious, I like to challenge myself, and I keep learning to get better at each. I enjoy building projects, taking initiative, and owning my work with accountability.</p>
+                        <a href = "documents/Divyansh_Dubey_CV_BI.pdf" target="_blank">Download CV</a>
+                        <div class="about-social">
+                            <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://github.com/divz1996" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="https://medium.com/@rgpvdebunkers" target="_blank" rel="noopener" aria-label="Medium"><i class="fab fa-medium-m"></i></a>
+                            <a href="https://www.youtube.com/@rgpv_de_bunkers6273" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </section> 
+        
+    <!-- Services Section Start -->
+    <section class="services" id="services">
+        <div class="max-width">
+            <h2 class="title">What do i offer</h2>
+            <div class="serv-content">
+                <div class="card">
+                    <div class="box">
+                        <i class="fas fa-file-alt"></i>
+                        <div class="text">Consulting &amp; Research</div>
+                        <p>Market research, business planning, and primary and secondary research, turned into clear, actionable recommendations.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="box">
+                        <i class="fas fa-chart-line"></i>
+                        <div class="text">Data Analytics, Data Science &amp; AI/ML</div>
+                        <p>SQL, Python, Power BI, Excel, Databricks and Metabase, from reporting and dashboards through to forecasting and machine learning.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="box">
+                        <i class="fas fa-bullhorn"></i>
+                        <div class="text">Marketing, Education &amp; Sales Analytics</div>
+                        <p>Campaign effectiveness, marketing performance, and education and sales data, turned into clear insight.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> 
+
+
+    <!-- Experience & Skills Section Start -->
+<section class="xp" id="experience">
+    <div class="max-width">
+        <h2 class="title">Experience, Education &amp; Skills</h2>
+
+        <div class="xp-panel">
+
+            <aside class="xp-side">
+                <p class="xp-side-title">Categories</p>
+                <ul class="xp-cats">
+                    <!-- <li><button type="button" data-cat="all">All</button></li> -->
+                    <li><button type="button" class="active" data-cat="experience">Work Experience</button></li>
+                    <li><button type="button" data-cat="consulting">Consulting</button></li>
+                    <li><button type="button" data-cat="skills">Skills &amp; Tools</button></li>
+                    <li><button type="button" data-cat="education">Education</button></li>
+                </ul>
+                <div class="xp-note">
+                    <strong>Currently</strong>
+                    <span>Data Admin and Reporting &amp; Power BI Analyst at Molson Coors, London.</span>
+                </div>
+            </aside>
+
+            <div class="xp-main">
+                <div class="xp-top">
+                    <span class="xp-crumb">Home &rsaquo; Experience &amp; Skills &rsaquo; <b id="xpCrumb">Work Experience</b></span>
+                </div>
+
+                <div class="xp-grid">
+
+                    <!-- WORK EXPERIENCE -->
+                    <article class="xp-card" data-cat="experience">
+                        <div class="xp-cover c1" data-label="Molson Coors">
+                            <img src="images/logos/molson.png" alt="" onerror="this.remove()">
+                        </div>
+                        <div class="xp-body">
+                            <h3>Data Admin | Reporting &amp; Power BI Analyst</h3>
+                            <p class="xp-sum">Own a Prophet-based campaign analytics and forecasting project end to end, and build Power BI reporting for commercial and operations teams.</p>
+                            <ul class="xp-more">
+                                <li>Own a Prophet-based campaign analytics and sales forecasting project end to end, from data preparation in Python, pandas, SQL and Databricks through to evaluation against forecast baselines.</li>
+                                <li>Evaluate campaign performance against forecast baselines, documenting assumptions and limitations to inform marketing investment discussions.</li>
+                                <li>Support a Marketing Analyst and shadow an external MMM consultant on data preparation, marketing drivers and model interpretation.</li>
+                                <li>Build and maintain Power BI reports and datasets, tracking sales, stock and service KPIs.</li>
+                                <li>Migrate legacy Excel and on-premise reports into Power BI, modelling SQL and Excel data into star-schema models with DAX measures.</li>
+                                <li>Validate and reconcile reporting datasets, resolving discrepancies with stakeholders.</li>
+                            </ul>
+                            <button type="button" class="xp-toggle">Show details</button>
+                        </div>
+                        <div class="xp-foot"><span class="xp-label">Molson Coors · London</span><span class="xp-badge">2026 – Present</span></div>
+                    </article>
+
+                    <article class="xp-card" data-cat="experience">
+                        <div class="xp-cover c4" data-label="Pepcoding">
+                            <img src="images/logos/pepcoding.png" alt="" onerror="this.remove()">
+                        </div>
+                        <div class="xp-body">
+                            <h3>Data Analyst</h3>
+                            <p class="xp-sum">Built SQL-driven Metabase dashboards to track sales funnels and user engagement.</p>
+                            <ul class="xp-more">
+                                <li>Designed SQL-driven Metabase dashboards to visualise sales funnels and user engagement, giving stakeholders self-service access to key metrics.</li>
+                                <li>Linked dashboards to source data so they refreshed automatically, reducing manual reporting effort.</li>
+                                <li>Analysed sales and lead data to monitor funnel conversion, campaign performance and representative activity, highlighting follow-up priorities.</li>
+                            </ul>
+                            <button type="button" class="xp-toggle">Show details</button>
+                        </div>
+                        <div class="xp-foot"><span class="xp-label">Pepcoding · Noida</span><span class="xp-badge">2021 – 22</span></div>
+                    </article>
+
+                    <article class="xp-card" data-cat="experience">
+                        <div class="xp-cover c3" data-label="Operations &amp; Data Administration">
+                            <img src="images/logos/vbps.png" alt="" onerror="this.remove()">
+                        </div>
+                        <div class="xp-body">
+                            <h3>School Administration</h3>
+                            <p class="xp-sum">Operations and data administration.</p>
+                            <!-- To add bullets, copy the <ul class="xp-more"> and <button class="xp-toggle"> lines from the card above -->
+                        </div>
+                        <div class="xp-foot"><span class="xp-label">Operations &amp; Data Admin</span><span class="xp-badge">2019 – 21</span></div>
+                    </article>
+
+                    <!-- CONSULTING -->
+                    <article class="xp-card" data-cat="consulting">
+                        <div class="xp-cover c2" data-label="IBM">
+                            <img src="images/logos/ibm.png" alt="" onerror="this.remove()">
+                        </div>
+                        <div class="xp-body">
+                            <h3>MBA Consulting Project, Data Analysis</h3>
+                            <p class="xp-sum">Analysed survey, audit and focus-group data in Excel and Python, and presented Power BI dashboards to IBM stakeholders.</p>
+                            <ul class="xp-more">
+                                <li>Analysed survey, course audit and focus-group data in Excel and Python to identify learner needs and engagement patterns.</li>
+                                <li>Applied descriptive and comparative statistics across learner groups to find engagement differences and improvement opportunities.</li>
+                                <li>Built Power BI dashboards and Excel reports to support evidence-based recommendations.</li>
+                                <li>Worked in a five-person team to turn stakeholder requirements into analysis and presented recommendations to IBM stakeholders.</li>
+                            </ul>
+                            <button type="button" class="xp-toggle">Show details</button>
+                        </div>
+                        <div class="xp-foot"><span class="xp-label">IBM · Consulting</span><span class="xp-badge">2025</span></div>
+                    </article>
+
+                    <article class="xp-card" data-cat="consulting">
+                        <div class="xp-cover c5" data-label="Carnival UK">
+                            <img src="images/logos/carnival.png" alt="" onerror="this.remove()">
+                        </div>
+                        <div class="xp-body">
+                            <h3>MBA Strategy &amp; Change Analyst</h3>
+                            <p class="xp-sum">Led a team benchmarking P&amp;O Cruises and Cunard against 4 competitors and presented recommendations to Carnival UK leadership.</p>
+                            <ul class="xp-more">
+                                <li>Led a team benchmarking P&amp;O Cruises and Cunard against 4 competitors across the customer journey.</li>
+                                <li>Analysed passenger data and industry research, including forecast market growth from 31.7M passengers (2023) to 39.7M (2027).</li>
+                                <li>Developed recommendations across 4 channels to increase Shore Experience bookings and presented them to Carnival UK leadership.</li>
+                            </ul>
+                            <button type="button" class="xp-toggle">Show details</button>
+                        </div>
+                        <div class="xp-foot"><span class="xp-label">Carnival UK · Consulting</span><span class="xp-badge">2024 – 25</span></div>
+                    </article>
+
+                    <!-- EDUCATION -->
+<article class="xp-card" data-cat="education">
+    <div class="xp-cover c1" data-label="University of Bath">
+        <img src="images/logos/bath.png" alt="" onerror="this.remove()">
+    </div>
+    <div class="xp-body">
+        <h3>MBA (2:1)</h3>
+        <p class="xp-sum">Business analytics and consulting-focused MBA. Won the Best Business Idea Award in Entrepreneurship in Action.</p>
+        <ul class="xp-more">
+            <li><strong>Modules:</strong> Advanced Business Analytics, Business Analytics (Core), Consulting Project.</li>
+            <li><strong>Projects:</strong> Cruise Change Consulting (Carnival Cruise Line); Luluboo, a microplastic-free baby bottle; Pizza Analytics Experiment.</li>
+            <li>Awarded Best Business Idea in Entrepreneurship in Action.</li>
+        </ul>
+        <button type="button" class="xp-toggle">Show details</button>
+    </div>
+    <div class="xp-foot"><span class="xp-label">University of Bath · UK</span><span class="xp-badge">2024 – 2025</span></div>
+</article>
+
+<article class="xp-card" data-cat="education">
+    <div class="xp-cover c4" data-label="IIM Indore">
+        <img src="images/logos/iim.png" alt="" onerror="this.remove()">
+    </div>
+    <div class="xp-body">
+        <h3>Integrated Program in Business Analytics (1st Class)</h3>
+        <p class="xp-sum">Ranked 2nd in the year group (GPA 3.66/4.0). Led the winning team in the IPBA Used Cars Agency Kaggle competition.</p>
+        <ul class="xp-more">
+            <li><strong>Modules:</strong> Power BI &amp; Data Visualization, Data Modelling, Python Programming, SQL, Big Data, Statistical Modelling &amp; Machine Learning, Data Storytelling.</li>
+            <li>Led the team that achieved the highest regression model accuracy in the Used Cars Agency Kaggle competition.</li>
+            <li>Capstone: Hotel Pricing and Demand Analytics (Python, SQL, Power BI).</li>
+        </ul>
+        <button type="button" class="xp-toggle">Show details</button>
+    </div>
+    <div class="xp-foot"><span class="xp-label">IIM Indore · India</span><span class="xp-badge">2021</span></div>
+</article>
+
+<article class="xp-card" data-cat="education">
+    <div class="xp-cover c3" data-label="PDSCT">
+        <img src="images/logos/pdsct.png" alt="" onerror="this.remove()">
+    </div>
+    
+    <div class="xp-body">
+        <h3>B.E. Computer Science (1st Class)</h3>
+        <p class="xp-sum">Ranked 5th in the year group. Major project: Student Information Management System.</p>
+        <ul class="xp-more">
+            <li><strong>Modules:</strong> Data Structures, Programming, Algorithms, Database Management Systems, Data Science &amp; Big Data, Machine Learning.</li>
+            <li>Major project: Student Information Management System (SQL, C#, .NET, HTML, CSS, JavaScript).</li>
+        </ul>
+        <button type="button" class="xp-toggle">Show details</button>
+    </div>
+    <div class="xp-foot"><span class="xp-label">PDSCT · India</span><span class="xp-badge">2015 – 2019</span></div>
+</article>
+
+                    <!-- SKILLS & TOOLS -->
+                    <article class="xp-card" data-cat="skills">
+                        <div class="xp-cover c1" data-label="Data &amp; Analysis"></div>
+                        <div class="xp-body">
+                            <h3>Data &amp; Analysis</h3>
+                            <div class="xp-tags"><span>SQL</span><span>Python</span><span>Pandas</span><span>NumPy</span><span>R</span><span>Excel</span></div>
+                        </div>
+                        <div class="xp-foot"><span class="xp-label">Tools</span><span class="xp-badge">6</span></div>
+                    </article>
+
+                    <article class="xp-card" data-cat="skills">
+                        <div class="xp-cover c2" data-label="BI &amp; Reporting"></div>
+                        <div class="xp-body">
+                            <h3>BI &amp; Reporting</h3>
+                            <div class="xp-tags"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Metabase</span><span>Dashboards</span></div>
+                        </div>
+                        <div class="xp-foot"><span class="xp-label">Tools</span><span class="xp-badge">5</span></div>
+                    </article>
+
+                    <article class="xp-card" data-cat="skills">
+                        <div class="xp-cover c4" data-label="Data Engineering"></div>
+                        <div class="xp-body">
+                            <h3>Data Engineering &amp; Platforms</h3>
+                            <div class="xp-tags"><span>Databricks</span><span>PostgreSQL</span><span>ETL</span><span>Data Modelling</span></div>
+                        </div>
+                        <div class="xp-foot"><span class="xp-label">Tools &amp; Skills</span><span class="xp-badge">4</span></div>
+                    </article>
+
+                    <article class="xp-card" data-cat="skills">
+                        <div class="xp-cover c3" data-label="Analytical Methods"></div>
+                        <div class="xp-body">
+                            <h3>Analytical Methods</h3>
+                            <div class="xp-tags"><span>Forecasting &amp; Time-Series</span><span>Campaign Effectiveness</span><span>Statistical Analysis</span><span>Market Research</span></div>
+                        </div>
+                        <div class="xp-foot"><span class="xp-label">Skills</span><span class="xp-badge">4</span></div>
+                    </article>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+   <!-- Projects Section Start -->
+<section class="projects" id="projects">
+    <div class="max-width">
+        <h2 class="title">My projects</h2>
+
+        <div class="pj-panel">
+
+            <div class="pj-filters">
+                <div class="pj-row" data-group="domain">
+                    <button class="active" data-filter="all">All domains</button>
+                    <button data-filter="salesmkt">Sales &amp; Marketing</button>
+                    <button data-filter="hospitality">Hospitality</button>
+                    <button data-filter="finance">Finance &amp; Insurance</button>
+                    <button data-filter="healthcare">Healthcare</button>
+                    <button data-filter="general">Other</button>
+                </div>
+                <div class="pj-row" data-group="area">
+                    <button class="active" data-filter="all">All skill areas</button>
+                    <button data-filter="powerbi">Power BI</button>
+                    <button data-filter="de">Data Engineering</button>
+                    <button data-filter="dsml">DS / ML</button>
+                    <button data-filter="ai">AI</button>
+                </div>
+            </div>
+
+            <div class="pj-viewport">
+                <button class="pj-nav pj-prev" aria-label="Previous project"><i class="fas fa-chevron-left"></i></button>
+
+                <div class="pj-track">
+                    <div class="pj-inner">
+
+                        <article class="pj-card" data-domain="hospitality" data-area="powerbi dsml">
+                            <h3 class="pj-head">Hotel Pricing &amp; Demand Analytics</h3>
+                            <div class="pj-body">
+                                <div class="pj-thumb" data-label="Hospitality">
+                                    <img src="images/projects/hotel.png" alt="" onerror="this.remove()">
+                                </div>
+                                <div class="pj-chips"><span>Python</span><span>SQL</span><span>Power BI</span></div>
+                                <p>Cleaned and linked 90,000+ reservation records, analysed seasonality and booking behaviour, and built a room-rate prediction model and self-service Power BI dashboards.</p>
+                            </div>
+                            <a class="pj-go" href="https://github.com/divz1996/hotel-room-pricing-analytics" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
+                        </article>
+
+                        <article class="pj-card" data-domain="salesmkt" data-area="powerbi">
+                            <h3 class="pj-head">FMCG Sales &amp; Promotions Dashboard</h3>
+                            <div class="pj-body">
+                                <div class="pj-thumb" data-label="Sales &amp; Marketing">
+                                    <img src="images/projects/fmcg.png" alt="" onerror="this.remove()">
+                                </div>
+                                <div class="pj-chips"><span>Power BI</span><span>SQL</span><span>Python</span></div>
+                                <p>Leadership-focused sales and promotions performance dashboard on synthetic 2022–2024 daily sales data, from data model and DAX through to reports and documentation.</p>
+                            </div>
+                            <a class="pj-go" href="https://github.com/divz1996/fmcg-sales-promotions-performance-dashboard" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
+                        </article>
+
+                        <article class="pj-card" data-domain="salesmkt" data-area="dsml">
+                            <h3 class="pj-head">Retail Customer &amp; Basket Analytics</h3>
+                            <div class="pj-body">
+                                <div class="pj-thumb" data-label="Sales &amp; Marketing">
+                                    <img src="images/projects/basket.png" alt="" onerror="this.remove()">
+                                </div>
+                                <div class="pj-chips"><span>Customer analytics</span><span>Basket analysis</span></div>
+                                <p>Customer, basket and category analytics case study using the Instacart dataset.</p>
+                            </div>
+                            <a class="pj-go" href="https://github.com/divz1996/retail-customer-basket-analytics" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
+                        </article>
+
+                        <article class="pj-card" data-domain="salesmkt" data-area="de powerbi">
+                            <h3 class="pj-head">Retail Data Warehouse &amp; Analytics</h3>
+                            <div class="pj-body">
+                                <div class="pj-thumb" data-label="Data Engineering">
+                                    <img src="images/projects/warehouse.png" alt="" onerror="this.remove()">
+                                </div>
+                                <div class="pj-chips"><span>Python</span><span>PostgreSQL</span><span>Power BI</span></div>
+                                <p>End-to-end retail data warehouse on the Online Retail II dataset, with Python ETL, a PostgreSQL star schema, data quality checks and Power BI reporting.</p>
+                            </div>
+                            <a class="pj-go" href="https://github.com/divz1996/retail-enterprise-data-warehouse-analytics" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
+                        </article>
+
+                        <article class="pj-card" data-domain="finance" data-area="powerbi de">
+                            <h3 class="pj-head">UK Insurance Market Insights Portal</h3>
+                            <div class="pj-body">
+                                <div class="pj-thumb" data-label="Insurance">
+                                    <img src="images/projects/insurance.png" alt="" onerror="this.remove()">
+                                </div>
+                                <div class="pj-chips"><span>SQL</span><span>Power BI</span><span>DAX</span><span>Power Query</span></div>
+                                <p>ABI-style subscriptions and helpdesk simulation with an SQL star schema, MI views and a Power BI dashboard covering KPIs, SLA and leakage for claims operations leadership.</p>
+                            </div>
+                            <a class="pj-go" href="https://github.com/divz1996/uk-insurance-market-statistics-insights-portal" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
+                        </article>
+
+                        <article class="pj-card" data-domain="finance" data-area="dsml">
+                            <h3 class="pj-head">Credit Risk Analysis &amp; Prediction</h3>
+                            <div class="pj-body">
+                                <div class="pj-thumb" data-label="Finance">
+                                    <img src="images/projects/credit.png" alt="" onerror="this.remove()">
+                                </div>
+                                <div class="pj-chips"><span>Python</span><span>Flask</span><span>ML</span></div>
+                                <p>End-to-end loan default project on LendingClub data: data preparation, EDA, model training, Flask app deployment and risk scoring.</p>
+                            </div>
+                            <a class="pj-go" href="https://github.com/divz1996/credit-risk-analysis-and-prediction" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
+                        </article>
+
+                        <article class="pj-card" data-domain="healthcare" data-area="dsml">
+                            <h3 class="pj-head">NHS A&amp;E Demand Forecasting</h3>
+                            <div class="pj-body">
+                                <div class="pj-thumb" data-label="Healthcare">
+                                    <img src="images/projects/nhs.png" alt="" onerror="this.remove()">
+                                </div>
+                                <div class="pj-chips"><span>Python</span><span>R</span><span class="wip">In progress</span></div>
+                                <p>Forecasting monthly NHS England A&amp;E attendances with Python and R.</p>
+                            </div>
+                            <a class="pj-go" href="https://github.com/divz1996/nhs-ae-demand-forecasting" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
+                        </article>
+
+                        <article class="pj-card" data-domain="general" data-area="ai dsml">
+                            <h3 class="pj-head">Computer Vision &amp; ML Projects</h3>
+                            <div class="pj-body">
+                                <div class="pj-thumb" data-label="AI / ML">
+                                    <img src="images/projects/vision.png" alt="" onerror="this.remove()">
+                                </div>
+                                <div class="pj-chips"><span>Python</span><span>OpenCV</span><span>MediaPipe</span></div>
+                                <p>A collection of computer vision and ML projects: eye blink and movement detection, face recognition, pose estimation and speech-based video transcription.</p>
+                            </div>
+                            <a class="pj-go" href="https://github.com/divyanshdubey/Computer-Vision-ML-Projects" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
+                        </article>
+
+                    </div>
+                </div>
+
+                <button class="pj-nav pj-next" aria-label="Next project"><i class="fas fa-chevron-right"></i></button>
+            </div>
+
+            <div class="pj-dots"></div>
+            <p class="pj-empty">No projects here yet. More coming soon.</p>
+
+        </div>
+    </div>
+</section>
+
+<!-- Blogs & Videos Section Start -->
+<section class="bl" id="blog">
+    <div class="max-width">
+        <h2 class="title">Blogs &amp; Videos</h2>
+
+        <div class="bl-viewport">
+            <button type="button" class="bl-nav bl-prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+
+            <div class="bl-track">
+
+                <!-- YouTube -->
+                <a class="bl-card" href="https://www.youtube.com/watch?v=cyXvn6QfVjE" target="_blank" rel="noopener">
+                    <span class="bl-pill">YouTube</span>
+                    <h3>The Semiconductor Devices</h3>
+                    <p>Unit 1 · EDC · CSE 3rd Semester · RGPV</p>
+                    <img class="bl-art" src="https://img.youtube.com/vi/cyXvn6QfVjE/mqdefault.jpg" alt="" onerror="this.remove()">
+                </a>
+
+                <a class="bl-card" href="https://www.youtube.com/watch?v=s8IJG6pu2uw" target="_blank" rel="noopener">
+                    <span class="bl-pill">YouTube</span>
+                    <h3>Types of Semiconductor Devices</h3>
+                    <p>Unit 1 · EDC · CSE 3rd Semester · RGPV</p>
+                    <img class="bl-art" src="https://img.youtube.com/vi/s8IJG6pu2uw/mqdefault.jpg" alt="" onerror="this.remove()">
+                </a>
+
+                <a class="bl-card" href="https://www.youtube.com/watch?v=sODTV9MCtTo" target="_blank" rel="noopener">
+                    <span class="bl-pill">YouTube</span>
+                    <h3>Theory of P-N Junction</h3>
+                    <p>Unit 1 · EDC · CSE 3rd Semester · RGPV</p>
+                    <img class="bl-art" src="https://img.youtube.com/vi/sODTV9MCtTo/mqdefault.jpg" alt="" onerror="this.remove()">
+                </a>
+
+                <a class="bl-card" href="https://www.youtube.com/watch?v=x7oBhsl3ejg" target="_blank" rel="noopener">
+                    <span class="bl-pill">YouTube</span>
+                    <h3>Temperature Dependence &amp; Breakdown Characteristics of P-N Junction</h3>
+                    <p>Unit 1 · EDC · CSE 3rd Semester · RGPV</p>
+                    <img class="bl-art" src="https://img.youtube.com/vi/x7oBhsl3ejg/mqdefault.jpg" alt="" onerror="this.remove()">
+                </a>
+
+                <a class="bl-card" href="https://www.youtube.com/watch?v=0jxlG2YikNk" target="_blank" rel="noopener">
+                    <span class="bl-pill">YouTube</span>
+                    <h3>The Junction Capacitance</h3>
+                    <p>Unit 1 · EDC · CSE 3rd Semester · RGPV</p>
+                    <img class="bl-art" src="https://img.youtube.com/vi/0jxlG2YikNk/mqdefault.jpg" alt="" onerror="this.remove()">
+                </a>
+
+                <a class="bl-card" href="https://www.youtube.com/watch?v=D8IyLTPp3sk" target="_blank" rel="noopener">
+                    <span class="bl-pill">YouTube</span>
+                    <h3>The Zener Diode</h3>
+                    <p>Unit 1 · EDC · CSE 3rd Semester · RGPV</p>
+                    <img class="bl-art" src="https://img.youtube.com/vi/D8IyLTPp3sk/mqdefault.jpg" alt="" onerror="this.remove()">
+                </a>
+
+                <a class="bl-card" href="https://www.youtube.com/watch?v=INouxdM9UkI" target="_blank" rel="noopener">
+                    <span class="bl-pill">YouTube</span>
+                    <h3>The Varactor Diode</h3>
+                    <p>Unit 1 · EDC · CSE 3rd Semester · RGPV</p>
+                    <img class="bl-art" src="https://img.youtube.com/vi/INouxdM9UkI/mqdefault.jpg" alt="" onerror="this.remove()">
+                </a>
+
+                <!-- Medium -->
+                <a class="bl-card" href="https://medium.com/@rgpvdebunkers/unit-1-semiconductor-devices-transistors-256131e63c7a" target="_blank" rel="noopener">
+                    <span class="bl-pill">Medium</span>
+                    <h3>EDC Unit 1: Semiconductor Devices &amp; Transistors</h3>
+                    <p>Study material for RGPV engineering students.</p>
+                    <span class="bl-art bl-glyph">M</span>
+                </a>
+
+                <a class="bl-card" href="https://medium.com/@rgpvdebunkers/eunit-5-integrated-circuits-foundations-fabrication-and-applications-a9dbf2b03016" target="_blank" rel="noopener">
+                    <span class="bl-pill">Medium</span>
+                    <h3>EDC Unit 5: Integrated Circuits</h3>
+                    <p>Foundations, fabrication and applications.</p>
+                    <span class="bl-art bl-glyph">M</span>
+                </a>
+
+                <a class="bl-card" href="https://medium.com/@rgpvdebunkers/ada-unit-1-algorithmic-foundations-analysis-design-and-efficiency-1c22fb0d4bef" target="_blank" rel="noopener">
+                    <span class="bl-pill">Medium</span>
+                    <h3>ADA Unit 1: Algorithmic Foundations</h3>
+                    <p>Analysis, design and efficiency of algorithms.</p>
+                    <span class="bl-art bl-glyph">M</span>
+                </a>
+
+                <a class="bl-card" href="https://medium.com/@rgpvdebunkers/ada-unit-2-greedy-strategy-and-examples-13a0029b3c3e" target="_blank" rel="noopener">
+                    <span class="bl-pill">Medium</span>
+                    <h3>ADA Unit 2: Greedy Strategy and Examples</h3>
+                    <p>An introduction to the greedy strategy.</p>
+                    <span class="bl-art bl-glyph">M</span>
+                </a>
+
+                <a class="bl-card" href="https://medium.com/@rgpvdebunkers/ada-unit-3-dynamic-programming-and-its-applications-85976a850199" target="_blank" rel="noopener">
+                    <span class="bl-pill">Medium</span>
+                    <h3>ADA Unit 3: Dynamic Programming</h3>
+                    <p>Optimal algorithms and applications in computer science.</p>
+                    <span class="bl-art bl-glyph">M</span>
+                </a>
+
+                <a class="bl-card" href="https://medium.com/@rgpvdebunkers/ada-unit-4-concept-of-dynamic-programming-2a77aa617ff0" target="_blank" rel="noopener">
+                    <span class="bl-pill">Medium</span>
+                    <h3>ADA Unit 4: Concept of Dynamic Programming</h3>
+                    <p>A systematic approach to algorithm design and optimisation.</p>
+                    <span class="bl-art bl-glyph">M</span>
+                </a>
+
+                <a class="bl-card" href="https://medium.com/@rgpvdebunkers/ada-unit-5-advanced-algorithms-backtracking-branch-bound-methods-lower-bound-theory-and-d15e2fda9ffa" target="_blank" rel="noopener">
+                    <span class="bl-pill">Medium</span>
+                    <h3>ADA Unit 5: Advanced Algorithms</h3>
+                    <p>Backtracking, branch &amp; bound and lower bound theory.</p>
+                    <span class="bl-art bl-glyph">M</span>
+                </a>
+
+                <a class="bl-card" href="https://medium.com/@rgpvdebunkers/ada-unit-6-understanding-trees-and-graphs-in-computational-science-a7f46a24ca6f" target="_blank" rel="noopener">
+                    <span class="bl-pill">Medium</span>
+                    <h3>ADA Unit 6: Trees and Graphs</h3>
+                    <p>Graph theory, traversals and NP-completeness.</p>
+                    <span class="bl-art bl-glyph">M</span>
+                </a>
+
+            </div><!-- end bl-track -->
+
+            <button type="button" class="bl-nav bl-next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+
+        <div class="bl-dots"></div>
+        <p class="bl-more">
+            <a href="https://www.youtube.com/@rgpv_de_bunkers6273" target="_blank" rel="noopener">More on YouTube &rarr;</a>
+            &nbsp;&nbsp;|&nbsp;&nbsp;
+            <a href="https://medium.com/@rgpvdebunkers" target="_blank" rel="noopener">More on Medium &rarr;</a>
+        </p>
+    </div>
+</section>
+    
+    <!-- Team Section Start
+
+    <section class="teams" id="teams">
+        <div class="max-width">
+            <h2 class="title">My teams</h2>
+            <div class="carousel owl-carousel">
+                <a href="" target="_blank">
+                    <div class="card">
+                        <div class="box">
+                            <img src="images/profile-2.jpeg" alt="">
+                            <div class="text">N Raja Subramanian</div>
+                            <p><b>Key Project Engineer</b><br>Hilti India Pvt Ltd
+                        </div>
+                    </div>
+                    </a>
+    
+                    <a href="https://www.linkedin.com/in/susmita-mukherjee-22387716/" target="_blank">
+                    <div class="card">
+                        <div class="box">
+                            <img src="images/profile-3.jpg" alt="">
+                            <div class="text">Susmita Mukherjee</div>
+                            <p><b>Co-founder</b><br>ScarusElixir Pvt Ltd <br>
+                            </p>
+                        </div>
+                    </div>
+                </a>
+    
+                    <a href="" target="_blank">
+                    <div class="card">
+                        <div class="box">
+                            <img src="images/profile-4.jpg" alt="" >
+                            <div class="text">Siddhartha</div>
+                            <p><b>Sr. Purchase & inventory</b><br>GS Alloys Casting Pvt Ltd
+                            </p>
+                        </div>
+                    </div>
+                </a>
+    
+                    <a href="https://www.linkedin.com/in/shikhar-sahu-041998/" target="_blank"> 
+                    <div class="card">
+                        <div class="box">
+                            <img src="images/profile-5.jpg" alt="">
+                            <div class="text">Shikhar Sahu</div>
+                            <p><b>Data Analyst Intern</b><br>Technocolabs
+                            </p>
+                        </div>
+                    </div>
+                </a>
+    
+                    <a href="https://www.linkedin.com/in/bikash-ram-279b2299/" target="_blank">
+                    <div class="card">
+                        <div class="box">
+                            <img src="images/profile-6.jpg" alt="">
+                            <div class="text">Bikash Ram</div>
+                            <p><b>Data Analyst</b><br>PWC SDC Kolkata Pvt Ltd
+                        </div>
+                    </div>
+                </a>
+    
+                    <a href="https://www.linkedin.com/in/mohamad-nibras-buhari-bb24011b4/" target="_blank">
+                    <div class="card">
+                        <div class="box">
+                            <img src="images/profile-7.jpg" alt="">
+                            <div class="text">Mohamad Nibras</div>
+                            <p><b>Data Analyst Intern</b><br>Labdox
+                        </div>
+                    </div>
+                </a>
+    
+                    <a href="https://www.linkedin.com/in/gaurree-bhambure-45515a190/" target="_blank">
+                    <div class="card">
+                        <div class="box">
+                            <img src="images/profile-8.jpg" alt="">
+                            <div class="text">Gaurree Bhambure-D</div>
+                            <p><b>Assistant Vice President</b><br>Credit Suisse AG
+                        </div>
+                    </div>
+                </a>
+    
+                    <a href="https://www.linkedin.com/in/gaurav-ingle-ba8823173/" target="_blank">
+                    <div class="card">
+                        <div class="box">
+                            <img src="images/profile-9.jpeg" alt="">
+                            <div class="text">Gaurav Ingle</div>
+                            <p><b>Data Analyst Intern</b><br>Technocolabs
+                        </div>
+                    </div>
+                    </a>
+    
+                    <a href="https://www.linkedin.com/in/ayush-khandelwal-a58a4a56/" target="_blank">
+                        <div class="card">
+                            <div class="box">
+                                <img src="images/profile-10.jpg" alt="">
+                                <div class="text">Ayush Khandelwal</div>
+                                <p><b>Sr. Software Engineer</b><br>Arezzo Sky
+                            </div>
+                        </div>
+                    </a>
+            </div>
+        </div>
+    </section>  -->
+
+<!-- Contact Section Start -->
+<section class="contact" id="contact">
+    <div class="max-width">
+        <h2 class="title">Contact me</h2>
+        <div class="contact-content">
+            <div class="column left">
+                <div class="text">Get in Touch</div>
+                <p>I'm open to data analytics, BI and data science roles. Send me a message and I'll get back to you.</p>
+                <div class="icons">
+                    <div class="row">
+                        <i class="fas fa-user"></i>
+                        <div class="info">
+                            <div class="head">Name</div>
+                            <div class="sub-title">Divyansh Dubey</div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div class="info">
+                            <div class="head">Address</div>
+                            <div class="sub-title">London, UK</div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <i class="fas fa-envelope"></i>
+                        <div class="info">
+                            <div class="head">Email</div>
+                            <div class="sub-title">vaarun.dub123@gmail.com</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column right">
+                <div class="text">Message Me</div>
+                <form action="https://formsubmit.co/vaarun.dub123@gmail.com" method="POST">
+                    <input type="hidden" name="_subject" value="New submission!">
+                    <input type="hidden" name="_next" value="<input type="hidden" name="_next" value="<input type="hidden" name="_next" value="https://divz1996.github.io/thank-you/index1.html">
+                    <div class="fields">
+                        <div class="field name">
+                            <input type="text" placeholder="Name" name="name" required>
+                        </div>
+                        <div class="field email">
+                            <input type="email" placeholder="Email" name="email" required>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <input type="text" placeholder="Subject" name="subject" required>
+                    </div>
+
+                    <div class="field textarea">
+                        <textarea cols="30" rows="10" placeholder="Write your message here..." name="textarea" required></textarea>
+                    </div>
+                    <div class="button">
+                        <button type="submit">Send message</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Footer Section Start -->
+
+    <footer>
+        <span>Created By <a href="#home">Divyansh Dubey</a> | <span class="far fa-copyright"></span> 2026 All rights reserved.</span>
+    </footer>
+
+
+        <script src="script.js"></script>
+    
+    
+
+</body>
+</html>
