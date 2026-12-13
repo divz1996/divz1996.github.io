@@ -742,10 +742,11 @@
 
             <div class="column right">
                 <div class="text">Message Me</div>
-                <form action="https://formsubmit.co/divyanshdubey1996@gmail.com" method="POST">
-                    <input type="hidden" name="_subject" value="New submission from my portfolio">
-                    <input type="hidden" name="_next" value="https://divz1996.github.io/thank-you/index1.html">
-                    <input type="hidden" name="_captcha" value="false">
+                <form action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="ecfb4ba6-feff-4377-aab0-742ce23820ce">
+                    <input type="hidden" name="subject" value="New submission from my portfolio">
+                    <input type="hidden" name="redirect" value="https://divz1996.github.io/thank-you/index1.html">
+                    <input type="checkbox" name="botcheck" style="display:none;">
                     <div class="fields">
                         <div class="field name">
                             <input type="text" placeholder="Name" name="name" required>
@@ -755,10 +756,10 @@
                         </div>
                     </div>
                     <div class="field">
-                        <input type="text" placeholder="Subject" name="subject" required>
+                        <input type="text" placeholder="Subject" name="user_subject" required>
                     </div>
                     <div class="field textarea">
-                        <textarea cols="30" rows="10" placeholder="Write your message here..." name="textarea" required></textarea>
+                        <textarea cols="30" rows="10" placeholder="Write your message here..." name="message" required></textarea>
                     </div>
                     <div class="button">
                         <button type="submit">Send message</button>
