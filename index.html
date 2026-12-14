@@ -387,182 +387,369 @@
     </div>
 </section>
 
-   <!-- Projects Section Start -->
+
+
+<!-- Projects Section Start -->
 <section class="projects" id="projects">
     <div class="max-width">
         <h2 class="title">My projects</h2>
 
-        <div class="pj-panel">
+        <div class="pj-panel pc-panel">
 
-            <div class="pj-filters">
-                <div class="pj-row" data-group="domain">
-                    <button class="active" data-filter="all">All domains</button>
-                    <button data-filter="salesmkt">Sales &amp; Marketing</button>
-                    <button data-filter="hospitality">Hospitality</button>
-                    <button data-filter="finance">Finance &amp; Insurance</button>
-                    <button data-filter="healthcare">Healthcare</button>
-                    <button data-filter="general">Other</button>
-                </div>
-                <div class="pj-row" data-group="area">
-                    <button class="active" data-filter="all">All skill areas</button>
-                    <button data-filter="powerbi">Power BI</button>
-                    <button data-filter="de">Data Engineering</button>
-                    <button data-filter="dsml">DS / ML</button>
-                    <button data-filter="ai">AI</button>
-                    <button data-filter="dev">Software Dev</button>
-                </div>
-            </div>
+            <aside class="pc-side">
+                <p class="pc-side-title">Type</p>
+                <ul class="pc-cats" data-group="type">
+                    <li><button type="button" class="active" data-filter="project">Projects <span class="pc-n"></span></button></li>
+                    <li><button type="button" data-filter="certificate">Certificates <span class="pc-n"></span></button></li>
+                </ul>
+            </aside>
 
-            <div class="pj-viewport">
-                <button class="pj-nav pj-prev" aria-label="Previous project"><i class="fas fa-chevron-left"></i></button>
+            <div class="pc-main">
+                <button type="button" class="pc-filter-toggle" id="pcFilterToggle">Filters <span id="pcActiveN"></span></button>
 
-                <div class="pj-track">
-                    <div class="pj-inner">
+                <div class="pj-filters pc-filters" id="pcFilters">
 
-                        <article class="pj-card" data-domain="hospitality" data-area="powerbi dsml">
-                            <h3 class="pj-head">Hotel Pricing &amp; Demand Analytics</h3>
-                            <div class="pj-body">
-                                <div class="pj-thumb" data-label="Hospitality">
-                                    <img src="images/projects/hotel.png" alt="" onerror="this.remove()">
-                                </div>
-                                <div class="pj-chips"><span>Python</span><span>SQL</span><span>Power BI</span></div>
-                                <p>Cleaned and linked 90,000+ reservation records, analysed seasonality and booking behaviour, and built a room-rate prediction model and self-service Power BI dashboards.</p>
+                    <div class="pc-group">
+                        <span class="pc-label">Industry</span>
+                        <div class="pc-strip">
+                            <button type="button" class="pc-arrow pc-left" aria-label="Scroll left"><i class="fas fa-chevron-left"></i></button>
+                            <div class="pj-row" data-group="domain">
+                                <button data-filter="fmcg">FMCG</button>
+                                <button data-filter="salesmkt">Sales &amp; Marketing</button>
+                                <button data-filter="finance">Finance &amp; Insurance</button>
+                                <button data-filter="healthcare">Healthcare</button>
+                                <button data-filter="education">Education</button>
+                                <button data-filter="hospitality">Travel &amp; Hospitality</button>
+                                <button data-filter="economics">Economics &amp; Public Sector</button>
+                                <button data-filter="general">Other</button>
                             </div>
-                            <a class="pj-go" href="https://github.com/divz1996/hotel-room-pricing-analytics" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
-                        </article>
-
-                        <article class="pj-card" data-domain="salesmkt" data-area="powerbi">
-                            <h3 class="pj-head">FMCG Sales &amp; Promotions Dashboard</h3>
-                            <div class="pj-body">
-                                <div class="pj-thumb" data-label="Sales &amp; Marketing">
-                                    <img src="images/projects/fmcg.png" alt="" onerror="this.remove()">
-                                </div>
-                                <div class="pj-chips"><span>Power BI</span><span>SQL</span><span>Python</span></div>
-                                <p>Leadership-focused sales and promotions performance dashboard on synthetic 2022–2024 daily sales data, from data model and DAX through to reports and documentation.</p>
-                            </div>
-                            <a class="pj-go" href="https://github.com/divz1996/fmcg-sales-promotions-performance-dashboard" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
-                        </article>
-
-                        <article class="pj-card" data-domain="salesmkt" data-area="dsml">
-                            <h3 class="pj-head">Retail Customer &amp; Basket Analytics</h3>
-                            <div class="pj-body">
-                                <div class="pj-thumb" data-label="Sales &amp; Marketing">
-                                    <img src="images/projects/basket.png" alt="" onerror="this.remove()">
-                                </div>
-                                <div class="pj-chips"><span>Customer analytics</span><span>Basket analysis</span></div>
-                                <p>Customer, basket and category analytics case study using the Instacart dataset.</p>
-                            </div>
-                            <a class="pj-go" href="https://github.com/divz1996/retail-customer-basket-analytics" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
-                        </article>
-
-                        <article class="pj-card" data-domain="salesmkt" data-area="de powerbi">
-                            <h3 class="pj-head">Retail Data Warehouse &amp; Analytics</h3>
-                            <div class="pj-body">
-                                <div class="pj-thumb" data-label="Data Engineering">
-                                    <img src="images/projects/warehouse.png" alt="" onerror="this.remove()">
-                                </div>
-                                <div class="pj-chips"><span>Python</span><span>PostgreSQL</span><span>Power BI</span></div>
-                                <p>End-to-end retail data warehouse on the Online Retail II dataset, with Python ETL, a PostgreSQL star schema, data quality checks and Power BI reporting.</p>
-                            </div>
-                            <a class="pj-go" href="https://github.com/divz1996/retail-enterprise-data-warehouse-analytics" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
-                        </article>
-
-                        <article class="pj-card" data-domain="finance" data-area="powerbi de">
-                            <h3 class="pj-head">UK Insurance Market Insights Portal</h3>
-                            <div class="pj-body">
-                                <div class="pj-thumb" data-label="Insurance">
-                                    <img src="images/projects/insurance.png" alt="" onerror="this.remove()">
-                                </div>
-                                <div class="pj-chips"><span>SQL</span><span>Power BI</span><span>DAX</span><span>Power Query</span></div>
-                                <p>ABI-style subscriptions and helpdesk simulation with an SQL star schema, MI views and a Power BI dashboard covering KPIs, SLA and leakage for claims operations leadership.</p>
-                            </div>
-                            <a class="pj-go" href="https://github.com/divz1996/uk-insurance-market-statistics-insights-portal" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
-                        </article>
-
-                        <article class="pj-card" data-domain="finance" data-area="dsml">
-                            <h3 class="pj-head">Credit Risk Analysis &amp; Prediction</h3>
-                            <div class="pj-body">
-                                <div class="pj-thumb" data-label="Finance">
-                                    <img src="images/projects/credit.png" alt="" onerror="this.remove()">
-                                </div>
-                                <div class="pj-chips"><span>Python</span><span>Flask</span><span>ML</span></div>
-                                <p>End-to-end loan default project on LendingClub data: data preparation, EDA, model training, Flask app deployment and risk scoring.</p>
-                            </div>
-                            <a class="pj-go" href="https://github.com/divz1996/credit-risk-analysis-and-prediction" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
-                        </article>
-
-                        <article class="pj-card" data-domain="healthcare" data-area="dsml">
-                            <h3 class="pj-head">NHS A&amp;E Demand Forecasting</h3>
-                            <div class="pj-body">
-                                <div class="pj-thumb" data-label="Healthcare">
-                                    <img src="images/projects/nhs.png" alt="" onerror="this.remove()">
-                                </div>
-                                <div class="pj-chips"><span>Python</span><span>R</span><span class="wip">In progress</span></div>
-                                <p>Forecasting monthly NHS England A&amp;E attendances with Python and R.</p>
-                            </div>
-                            <a class="pj-go" href="https://github.com/divz1996/nhs-ae-demand-forecasting" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
-                        </article>
-
-                        <article class="pj-card" data-domain="general" data-area="ai dsml">
-                            <h3 class="pj-head">Computer Vision &amp; ML Projects</h3>
-                            <div class="pj-body">
-                                <div class="pj-thumb" data-label="AI / ML">
-                                    <img src="images/projects/vision.png" alt="" onerror="this.remove()">
-                                </div>
-                                <div class="pj-chips"><span>Python</span><span>OpenCV</span><span>MediaPipe</span></div>
-                                <p>A collection of computer vision and ML projects: eye blink and movement detection, face recognition, pose estimation and speech-based video transcription.</p>
-                            </div>
-                            <a class="pj-go" href="https://github.com/divyanshdubey/Computer-Vision-ML-Projects" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
-                        </article>
-
-                        <article class="pj-card" data-domain="general" data-area="dsml">
-                            <h3 class="pj-head">GDP Forecasting: ARIMA Model</h3>
-                            <div class="pj-body">
-                                <div class="pj-thumb" data-label="Economics">
-                                    <img src="images/projects/gdp.png" alt="" onerror="this.remove()">
-                                </div>
-                                <div class="pj-chips"><span>R</span><span>ARIMA</span><span>EDA</span></div>
-                                <p>Forecast India's GDP for the next 10 years in R Studio: cleaned and prepared the data, plotted ACF and PACF, ran Dickey-Fuller tests, then built, validated and forecast with an ARIMA model.</p>
-                            </div>
-                            <a class="pj-go" href="PASTE_LINK" target="_blank" rel="noopener" aria-label="View project">&#8599;</a>
-                        </article>
-
-                        <article class="pj-card" data-domain="general" data-area="dsml">
-                            <h3 class="pj-head">Used Cars Price Prediction (Kaggle)</h3>
-                            <div class="pj-body">
-                                <div class="pj-thumb" data-label="Automotive">
-                                    <img src="images/projects/usedcars.png" alt="" onerror="this.remove()">
-                                </div>
-                                <div class="pj-chips"><span>R</span><span>Regression</span><span>EDA</span></div>
-                                <p>IPBA competition run by IIM Indore and Jigsaw Academy. Our team cleaned the data, ran EDA and feature engineering, and built a linear regression model to estimate used-car prices, with business insights from the results.</p>
-                            </div>
-                            <a class="pj-go" href="PASTE_LINK" target="_blank" rel="noopener" aria-label="View project">&#8599;</a>
-                        </article>
-
-                        <article class="pj-card" data-domain="general" data-area="dev">
-                            <h3 class="pj-head">Student Information Management System</h3>
-                            <div class="pj-body">
-                                <div class="pj-thumb" data-label="Education">
-                                    <img src="images/projects/sims.png" alt="" onerror="this.remove()">
-                                </div>
-                                <div class="pj-chips"><span>C#</span><span>.NET</span><span>SQL</span></div>
-                                <p>Desktop application that helps institutes maintain student records efficiently, replacing a slow, scattered manual system with an easy-to-use interface.</p>
-                            </div>
-                            <a class="pj-go" href="PASTE_LINK" target="_blank" rel="noopener" aria-label="View project">&#8599;</a>
-                        </article>
-
+                            <button type="button" class="pc-arrow pc-right" aria-label="Scroll right"><i class="fas fa-chevron-right"></i></button>
+                        </div>
                     </div>
+
+                    <div class="pc-group">
+                        <span class="pc-label">Capability</span>
+                        <div class="pc-strip">
+                            <button type="button" class="pc-arrow pc-left" aria-label="Scroll left"><i class="fas fa-chevron-left"></i></button>
+                            <div class="pj-row" data-group="area">
+                                <button data-filter="viz">Data Visualisation &amp; BI</button>
+                                <button data-filter="analytics">Data Analytics &amp; Statistics</button>
+                                <button data-filter="de">Data Engineering</button>
+                                <button data-filter="dsml">Data Science &amp; ML</button>
+                                <button data-filter="ai">AI</button>
+                                <button data-filter="dev">Software Development</button>
+                                <button data-filter="consulting">Business &amp; Consulting</button>
+                            </div>
+                            <button type="button" class="pc-arrow pc-right" aria-label="Scroll right"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="pc-group">
+                        <span class="pc-label">Tools &amp; Platforms</span>
+                        <div class="pc-strip">
+                            <button type="button" class="pc-arrow pc-left" aria-label="Scroll left"><i class="fas fa-chevron-left"></i></button>
+                            <div class="pj-row" data-group="tools">
+                                <button data-filter="powerbi">Power BI</button>
+                                <button data-filter="sql">SQL</button>
+                                <button data-filter="python">Python</button>
+                                <button data-filter="r">R</button>
+                                <button data-filter="excel">Excel</button>
+                                <button data-filter="databricks">Databricks</button>
+                                <button data-filter="git">Git</button>
+                                <button data-filter="cloud">Cloud</button>
+                                <button data-filter="other">Other</button>
+                            </div>
+                            <button type="button" class="pc-arrow pc-right" aria-label="Scroll right"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+
                 </div>
 
-                <button class="pj-nav pj-next" aria-label="Next project"><i class="fas fa-chevron-right"></i></button>
+                <div class="pc-bar">
+                    <span id="pcCount"></span>
+                    <button type="button" class="pc-link" id="pcClear" hidden>Clear filters</button>
+                </div>
+
+                <div class="pj-viewport">
+                    <button class="pj-nav pj-prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+
+                    <div class="pj-track">
+                        <div class="pj-inner">
+
+                            <article class="pj-card" data-type="project" data-domain="hospitality" data-area="viz dsml" data-tools="python sql powerbi">
+                                <h3 class="pj-head">Hotel Pricing &amp; Demand Analytics</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="Hospitality"><img src="images/projects/hotel.png" alt="" onerror="this.remove()"></div>
+                                    <div class="pj-chips"><span>Python</span><span>SQL</span><span>Power BI</span></div>
+                                    <p>Cleaned and linked 90,000+ reservation records, analysed seasonality and booking behaviour, and built a room-rate prediction model and self-service Power BI dashboards.</p>
+                                </div>
+                                <a class="pj-go" href="https://github.com/divz1996/hotel-room-pricing-analytics" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
+                            </article>
+
+                            <article class="pj-card" data-type="project" data-domain="fmcg salesmkt" data-area="viz" data-tools="powerbi sql python">
+                                <h3 class="pj-head">FMCG Sales &amp; Promotions Dashboard</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="Sales &amp; Marketing"><img src="images/projects/fmcg.png" alt="" onerror="this.remove()"></div>
+                                    <div class="pj-chips"><span>Power BI</span><span>SQL</span><span>Python</span></div>
+                                    <p>Leadership-focused sales and promotions performance dashboard on synthetic 2022–2024 daily sales data, from data model and DAX through to reports and documentation.</p>
+                                </div>
+                                <a class="pj-go" href="https://github.com/divz1996/fmcg-sales-promotions-performance-dashboard" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
+                            </article>
+
+                            <article class="pj-card" data-type="project" data-domain="salesmkt" data-area="analytics dsml" data-tools="python">
+                                <h3 class="pj-head">Retail Customer &amp; Basket Analytics</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="Sales &amp; Marketing"><img src="images/projects/basket.png" alt="" onerror="this.remove()"></div>
+                                    <div class="pj-chips"><span>Customer analytics</span><span>Basket analysis</span></div>
+                                    <p>Customer, basket and category analytics case study using the Instacart dataset.</p>
+                                </div>
+                                <a class="pj-go" href="https://github.com/divz1996/retail-customer-basket-analytics" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
+                            </article>
+
+                            <article class="pj-card" data-type="project" data-domain="salesmkt" data-area="de viz" data-tools="python sql powerbi">
+                                <h3 class="pj-head">Retail Data Warehouse &amp; Analytics</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="Data Engineering"><img src="images/projects/warehouse.png" alt="" onerror="this.remove()"></div>
+                                    <div class="pj-chips"><span>Python</span><span>PostgreSQL</span><span>Power BI</span></div>
+                                    <p>End-to-end retail data warehouse on the Online Retail II dataset, with Python ETL, a PostgreSQL star schema, data quality checks and Power BI reporting.</p>
+                                </div>
+                                <a class="pj-go" href="https://github.com/divz1996/retail-enterprise-data-warehouse-analytics" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
+                            </article>
+
+                            <article class="pj-card" data-type="project" data-domain="finance" data-area="viz de" data-tools="sql powerbi">
+                                <h3 class="pj-head">UK Insurance Market Insights Portal</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="Insurance"><img src="images/projects/insurance.png" alt="" onerror="this.remove()"></div>
+                                    <div class="pj-chips"><span>SQL</span><span>Power BI</span><span>DAX</span><span>Power Query</span></div>
+                                    <p>ABI-style subscriptions and helpdesk simulation with an SQL star schema, MI views and a Power BI dashboard covering KPIs, SLA and leakage for claims operations leadership.</p>
+                                </div>
+                                <a class="pj-go" href="https://github.com/divz1996/uk-insurance-market-statistics-insights-portal" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
+                            </article>
+
+                                                        <article class="pj-card" data-type="project" data-domain="finance" data-area="dsml" data-tools="python">
+                                <h3 class="pj-head">Credit Risk Analysis &amp; Prediction</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="Finance">
+                                        <img src="images/projects/credit.png" alt="" onerror="this.remove()">
+                                    </div>
+                                    <div class="pj-chips"><span>Python</span><span>Flask</span><span>ML</span></div>
+                                    <p>End-to-end loan default project on LendingClub data: data preparation, EDA, model training, Flask app deployment and risk scoring.</p>
+                                </div>
+                                <a class="pj-go" href="https://github.com/divz1996/credit-risk-analysis-and-prediction" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
+                            </article>
+
+                            <article class="pj-card" data-type="project" data-domain="healthcare" data-area="dsml analytics" data-tools="python r">
+                                <h3 class="pj-head">NHS A&amp;E Demand Forecasting</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="Healthcare">
+                                        <img src="images/projects/nhs.png" alt="" onerror="this.remove()">
+                                    </div>
+                                    <div class="pj-chips"><span>Python</span><span>R</span><span class="wip">In progress</span></div>
+                                    <p>Forecasting monthly NHS England A&amp;E attendances with Python and R.</p>
+                                </div>
+                                <a class="pj-go" href="https://github.com/divz1996/nhs-ae-demand-forecasting" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
+                            </article>
+
+                            <article class="pj-card" data-type="project" data-domain="general" data-area="ai dsml" data-tools="python">
+                                <h3 class="pj-head">Computer Vision &amp; ML Projects</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="AI / ML">
+                                        <img src="images/projects/vision.png" alt="" onerror="this.remove()">
+                                    </div>
+                                    <div class="pj-chips"><span>Python</span><span>OpenCV</span><span>MediaPipe</span></div>
+                                    <p>A collection of computer vision and ML projects: eye blink and movement detection, face recognition, pose estimation and speech-based video transcription.</p>
+                                </div>
+                                <a class="pj-go" href="https://github.com/divyanshdubey/Computer-Vision-ML-Projects" target="_blank" rel="noopener" aria-label="View on GitHub">&#8599;</a>
+                            </article>
+
+                            <article class="pj-card" data-type="project" data-domain="economics" data-area="analytics dsml" data-tools="r">
+                                <h3 class="pj-head">GDP Forecasting: ARIMA Model</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="Economics">
+                                        <img src="images/projects/gdp.png" alt="" onerror="this.remove()">
+                                    </div>
+                                    <div class="pj-chips"><span>R</span><span>ARIMA</span><span>EDA</span></div>
+                                    <p>Forecast India's GDP for the next 10 years in R Studio: cleaned and prepared the data, plotted ACF and PACF, ran Dickey-Fuller tests, then built, validated and forecast with an ARIMA model.</p>
+                                </div>
+                                <a class="pj-go" href="#" aria-label="View project">&#8599;</a>
+                            </article>
+
+                            <article class="pj-card" data-type="project" data-domain="general" data-area="analytics dsml" data-tools="r">
+                                <h3 class="pj-head">Used Cars Price Prediction (Kaggle)</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="Automotive">
+                                        <img src="images/projects/usedcars.png" alt="" onerror="this.remove()">
+                                    </div>
+                                    <div class="pj-chips"><span>R</span><span>Regression</span><span>EDA</span></div>
+                                    <p>IPBA competition run by IIM Indore and Jigsaw Academy. Our team cleaned the data, ran EDA and feature engineering, and built a linear regression model to estimate used-car prices.</p>
+                                </div>
+                                <a class="pj-go" href="#" aria-label="View project">&#8599;</a>
+                            </article>
+
+                            <article class="pj-card" data-type="project" data-domain="education" data-area="dev" data-tools="other">
+                                <h3 class="pj-head">Student Information Management System</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="Education">
+                                        <img src="images/projects/sims.png" alt="" onerror="this.remove()">
+                                    </div>
+                                    <div class="pj-chips"><span>C#</span><span>.NET</span><span>SQL</span></div>
+                                    <p>Desktop application that helps institutes maintain student records efficiently, replacing a slow, scattered manual system with an easy-to-use interface.</p>
+                                </div>
+                                <a class="pj-go" href="#" aria-label="View project">&#8599;</a>
+                            </article>
+
+
+                                                        <!-- DATACAMP CERTIFICATES -->
+                            <article class="pj-card" data-type="certificate" data-domain="general" data-area="analytics dsml" data-tools="python">
+                                <h3 class="pj-head">Data Manipulation with pandas</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="DataCamp"><img src="images/certs/datacamp.png" alt="" onerror="this.remove()"></div>
+                                    <div class="pj-chips"><span>Python</span><span>pandas</span></div>
+                                    <p>DataCamp course on transforming, filtering, aggregating and summarising data with pandas.</p>
+                                </div>
+                                <a class="pj-go" href="https://www.datacamp.com/statement-of-accomplishment/course/04a845ba05b17d142a82b00fc7f0326e0fe444e9" target="_blank" rel="noopener" aria-label="View certificate">&#8599;</a>
+                            </article>
+
+                            <article class="pj-card" data-type="certificate" data-domain="general" data-area="dsml" data-tools="python">
+                                <h3 class="pj-head">Intermediate Python</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="DataCamp"><img src="images/certs/datacamp.png" alt="" onerror="this.remove()"></div>
+                                    <div class="pj-chips"><span>Python</span><span>Matplotlib</span></div>
+                                    <p>DataCamp course covering data visualisation, dictionaries, DataFrames, loops and control flow in Python.</p>
+                                </div>
+                                <a class="pj-go" href="https://www.datacamp.com/statement-of-accomplishment/course/bf13476bfb6cc44eacc3204c8f818066c4fcde10" target="_blank" rel="noopener" aria-label="View certificate">&#8599;</a>
+                            </article>
+
+                            <article class="pj-card" data-type="certificate" data-domain="general" data-area="dsml" data-tools="python">
+                                <h3 class="pj-head">Introduction to Python</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="DataCamp"><img src="images/certs/datacamp.png" alt="" onerror="this.remove()"></div>
+                                    <div class="pj-chips"><span>Python</span><span>NumPy</span></div>
+                                    <p>DataCamp course on Python fundamentals, lists, functions, packages and NumPy.</p>
+                                </div>
+                                <a class="pj-go" href="https://www.datacamp.com/statement-of-accomplishment/course/423b60ebe3b6f4e820694448a125da77491f2cf7" target="_blank" rel="noopener" aria-label="View certificate">&#8599;</a>
+                            </article>
+
+                            <article class="pj-card" data-type="certificate" data-domain="general" data-area="viz" data-tools="excel">
+                                <h3 class="pj-head">Data Visualization in Excel</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="DataCamp"><img src="images/certs/datacamp.png" alt="" onerror="this.remove()"></div>
+                                    <div class="pj-chips"><span>Excel</span><span>Charts</span></div>
+                                    <p>DataCamp course on building clear charts and visuals in Excel to communicate insights.</p>
+                                </div>
+                                <a class="pj-go" href="https://www.datacamp.com/statement-of-accomplishment/course/7274c47472ec167d884adf8904760b494fef130b" target="_blank" rel="noopener" aria-label="View certificate">&#8599;</a>
+                            </article>
+
+                            <article class="pj-card" data-type="certificate" data-domain="general" data-area="analytics" data-tools="excel">
+                                <h3 class="pj-head">Data Preparation in Excel</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="DataCamp"><img src="images/certs/datacamp.png" alt="" onerror="this.remove()"></div>
+                                    <div class="pj-chips"><span>Excel</span><span>Data cleaning</span></div>
+                                    <p>DataCamp course on cleaning, structuring and preparing data in Excel for analysis.</p>
+                                </div>
+                                <a class="pj-go" href="https://www.datacamp.com/statement-of-accomplishment/course/549732f2f5f07c7d24084f0bd722998b78481b23" target="_blank" rel="noopener" aria-label="View certificate">&#8599;</a>
+                            </article>
+
+                            <article class="pj-card" data-type="certificate" data-domain="general" data-area="analytics" data-tools="excel">
+                                <h3 class="pj-head">Introduction to Excel</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="DataCamp"><img src="images/certs/datacamp.png" alt="" onerror="this.remove()"></div>
+                                    <div class="pj-chips"><span>Excel</span><span>Formulas</span></div>
+                                    <p>DataCamp course on Excel basics, formulas, functions and working with spreadsheets.</p>
+                                </div>
+                                <a class="pj-go" href="https://www.datacamp.com/statement-of-accomplishment/course/3dab08707c65da263bc8cb66579360c4c4f5d1a9" target="_blank" rel="noopener" aria-label="View certificate">&#8599;</a>
+                            </article>
+
+                            <article class="pj-card" data-type="certificate" data-domain="general" data-area="viz" data-tools="powerbi">
+                                <h3 class="pj-head">Introduction to Power BI</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="DataCamp"><img src="images/certs/datacamp.png" alt="" onerror="this.remove()"></div>
+                                    <div class="pj-chips"><span>Power BI</span><span>Dashboards</span></div>
+                                    <p>DataCamp course on loading data, building visuals and creating reports in Power BI.</p>
+                                </div>
+                                <a class="pj-go" href="https://www.datacamp.com/statement-of-accomplishment/course/4fbedf335703d013da8eac41266932227c9d1fdd" target="_blank" rel="noopener" aria-label="View certificate">&#8599;</a>
+                            </article>
+
+                            <article class="pj-card" data-type="certificate" data-domain="general" data-area="ai dsml" data-tools="python">
+                                <h3 class="pj-head">Transformer Models with PyTorch</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="DataCamp"><img src="images/certs/datacamp.png" alt="" onerror="this.remove()"></div>
+                                    <div class="pj-chips"><span>Python</span><span>PyTorch</span><span>Transformers</span></div>
+                                    <p>DataCamp course on building and training transformer models with PyTorch.</p>
+                                </div>
+                                <a class="pj-go" href="https://www.datacamp.com/statement-of-accomplishment/course/f79184530138c6d545571aaa7afd12268a0b831e" target="_blank" rel="noopener" aria-label="View certificate">&#8599;</a>
+                            </article>
+
+                            <article class="pj-card" data-type="certificate" data-domain="general" data-area="analytics de" data-tools="sql">
+                                <h3 class="pj-head">Joining Data in SQL</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="DataCamp"><img src="images/certs/datacamp.png" alt="" onerror="this.remove()"></div>
+                                    <div class="pj-chips"><span>SQL</span><span>Joins</span></div>
+                                    <p>DataCamp course on combining tables with joins, set operations and subqueries in SQL.</p>
+                                </div>
+                                <a class="pj-go" href="https://www.datacamp.com/statement-of-accomplishment/course/3d5425061e425043a6f144c2d114034d96070da7" target="_blank" rel="noopener" aria-label="View certificate">&#8599;</a>
+                            </article>
+
+                            <article class="pj-card" data-type="certificate" data-domain="general" data-area="analytics" data-tools="sql">
+                                <h3 class="pj-head">Intermediate SQL</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="DataCamp"><img src="images/certs/datacamp.png" alt="" onerror="this.remove()"></div>
+                                    <div class="pj-chips"><span>SQL</span><span>Aggregation</span></div>
+                                    <p>DataCamp course on filtering, aggregating and sorting data with SQL.</p>
+                                </div>
+                                <a class="pj-go" href="https://www.datacamp.com/statement-of-accomplishment/course/d80eeb2b1e35536a7d07b582b099f410053899db" target="_blank" rel="noopener" aria-label="View certificate">&#8599;</a>
+                            </article>
+
+                            <article class="pj-card" data-type="certificate" data-domain="general" data-area="analytics" data-tools="sql">
+                                <h3 class="pj-head">Introduction to SQL</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="DataCamp"><img src="images/certs/datacamp.png" alt="" onerror="this.remove()"></div>
+                                    <div class="pj-chips"><span>SQL</span><span>Querying</span></div>
+                                    <p>DataCamp course on SQL basics: selecting, filtering and querying relational databases.</p>
+                                </div>
+                                <a class="pj-go" href="https://www.datacamp.com/statement-of-accomplishment/course/29adf94654833e8ff0fbaed5f7be9fef238f440f" target="_blank" rel="noopener" aria-label="View certificate">&#8599;</a>
+                            </article>
+
+                            <article class="pj-card" data-type="certificate" data-domain="general" data-area="ai dsml" data-tools="python">
+                                <h3 class="pj-head">Introduction to Deep Learning with PyTorch</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="DataCamp"><img src="images/certs/datacamp.png" alt="" onerror="this.remove()"></div>
+                                    <div class="pj-chips"><span>Python</span><span>PyTorch</span><span>Deep learning</span></div>
+                                    <p>DataCamp course on building and training neural networks with PyTorch.</p>
+                                </div>
+                                <a class="pj-go" href="https://www.datacamp.com/statement-of-accomplishment/course/0d640f5bbed9fa5f16f384d11f0e7a4502510ef5" target="_blank" rel="noopener" aria-label="View certificate">&#8599;</a>
+                            </article>
+
+                            <article class="pj-card" data-type="certificate" data-domain="general" data-area="ai dsml" data-tools="python">
+                                <h3 class="pj-head">Introduction to TensorFlow in Python</h3>
+                                <div class="pj-body">
+                                    <div class="pj-thumb" data-label="DataCamp"><img src="images/certs/datacamp.png" alt="" onerror="this.remove()"></div>
+                                    <div class="pj-chips"><span>Python</span><span>TensorFlow</span></div>
+                                    <p>DataCamp course on building and training machine learning models with TensorFlow.</p>
+                                </div>
+                                <a class="pj-go" href="https://www.datacamp.com/statement-of-accomplishment/course/08df5ae119267358b5986e93b776f25711a80a4e" target="_blank" rel="noopener" aria-label="View certificate">&#8599;</a>
+                            </article>
+
+
+                        </div>
+                    </div>
+
+                    <button class="pj-nav pj-next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+
+                <div class="pj-dots"></div>
+                <p class="pj-empty">No items match these filters.</p>
             </div>
-
-            <div class="pj-dots"></div>
-            <p class="pj-empty">No projects here yet. More coming soon.</p>
-
         </div>
     </div>
 </section>
+
+
+
+
+
+
+
 
 <!-- Blogs & Videos Section Start -->
 <section class="bl" id="blog">

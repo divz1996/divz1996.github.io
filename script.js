@@ -73,7 +73,7 @@ $(document).ready(function(){
 });
 
 
-// projects slider + filters
+// projects & certifications: slider + filters
 (function(){
     var section = document.querySelector('.projects');
     if(!section) return;
@@ -85,7 +85,25 @@ $(document).ready(function(){
     var prev = section.querySelector('.pj-prev');
     var next = section.querySelector('.pj-next');
     var empty = section.querySelector('.pj-empty');
-    var active = { domain: 'all', area: 'all' };
+    var groups = [].slice.call(section.querySelectorAll('[data-group]'));
+    var strips = [].slice.call(section.querySelectorAll('.pc-strip'));
+    var countEl = section.querySelector('#pcCount');
+    var clearBtn = section.querySelector('#pcClear');
+    var toggleBtn = section.querySelector('#pcFilterToggle');
+    var filterBox = section.querySelector('#pcFilters');
+    var activeN = section.querySelector('#pcActiveN');
+    var state = { type: 'project', domain: 'all', area: 'all', tools: 'all' };
+
+    function has(card, g, v){
+        if(v === 'all') return true;
+        return (card.dataset[g] || '').split(' ').indexOf(v) > -1;
+    }
+
+    function matches(card, skip){
+        return Object.keys(state).every(function(g){
+            return g === skip || has(card, g, state[g]);
+        });
+    }
 
     function visibleCards(){
         return cards.filter(function(c){ return !c.classList.contains('hide'); });
@@ -124,7 +142,7 @@ $(document).ready(function(){
 
         visibleCards().forEach(function(c, i){
             var b = document.createElement('button');
-            b.setAttribute('aria-label', 'Go to project ' + (i + 1));
+            b.setAttribute('aria-label', 'Go to item ' + (i + 1));
             b.addEventListener('click', function(){
                 track.scrollTo({ left: c.offsetLeft - 4, behavior: 'smooth' });
             });
@@ -133,38 +151,107 @@ $(document).ready(function(){
         updateDots();
     }
 
+    // filter strips: show arrows only when more options are off-screen
+    function updateStrips(){
+        strips.forEach(function(s){
+            var row = s.querySelector('.pj-row');
+            s.classList.toggle('can-left', row.scrollLeft > 4);
+            s.classList.toggle('can-right', row.scrollLeft < row.scrollWidth - row.clientWidth - 4);
+        });
+    }
+
+    function updateOptions(){
+        groups.forEach(function(el){
+            var g = el.dataset.group;
+            var anyShown = false;
+            el.querySelectorAll('button').forEach(function(b){
+                var v = b.dataset.filter;
+                var n = cards.filter(function(c){ return matches(c, g) && has(c, g, v); }).length;
+                if(g === 'type'){
+                    b.querySelector('.pc-n').textContent = '(' + n + ')';
+                }else{
+                    b.hidden = n === 0 && state[g] !== v;
+                    if(!b.hidden) anyShown = true;
+                }
+            });
+            if(g !== 'type') el.closest('.pc-group').hidden = !anyShown;
+        });
+        updateStrips();
+    }
+
     function applyFilters(){
         var shown = 0;
-        cards.forEach(function(card){
-            var okD = active.domain === 'all' || card.dataset.domain.split(' ').indexOf(active.domain) > -1;
-            var okA = active.area === 'all' || card.dataset.area.split(' ').indexOf(active.area) > -1;
-            var ok = okD && okA;
-            card.classList.toggle('hide', !ok);
+        cards.forEach(function(c){
+            var ok = matches(c);
+            c.classList.toggle('hide', !ok);
             if(ok) shown++;
         });
         empty.style.display = shown === 0 ? 'block' : 'none';
+        countEl.textContent = 'Showing ' + shown + ' ' + (state.type === 'project' ? 'projects' : 'certificates');
+
+        var n = ['domain', 'area', 'tools'].filter(function(g){ return state[g] !== 'all'; }).length;
+        clearBtn.hidden = n === 0;
+        activeN.textContent = n ? '(' + n + ' active)' : '';
+
         track.scrollLeft = 0;
+        updateOptions();
         buildDots();
     }
 
-    section.querySelectorAll('.pj-row').forEach(function(row){
-        row.addEventListener('click', function(e){
-            if(e.target.tagName !== 'BUTTON') return;
-            row.querySelectorAll('button').forEach(function(b){ b.classList.remove('active'); });
-            e.target.classList.add('active');
-            active[row.dataset.group] = e.target.dataset.filter;
+    strips.forEach(function(s){
+        var row = s.querySelector('.pj-row');
+        s.querySelector('.pc-left').addEventListener('click', function(){
+            row.scrollBy({ left: -row.clientWidth * 0.7, behavior: 'smooth' });
+        });
+        s.querySelector('.pc-right').addEventListener('click', function(){
+            row.scrollBy({ left: row.clientWidth * 0.7, behavior: 'smooth' });
+        });
+        row.addEventListener('scroll', updateStrips, { passive: true });
+    });
+
+    groups.forEach(function(el){
+        el.addEventListener('click', function(e){
+            var b = e.target.closest('button');
+            if(!b || !el.contains(b)) return;
+            var g = el.dataset.group;
+            var v = b.dataset.filter;
+            var already = state[g] === v;
+            if(g === 'type' && already) return;
+
+            el.querySelectorAll('button').forEach(function(x){ x.classList.remove('active'); });
+            if(g !== 'type' && already){
+                state[g] = 'all';
+            }else{
+                state[g] = v;
+                b.classList.add('active');
+            }
             applyFilters();
         });
+    });
+
+    clearBtn.addEventListener('click', function(){
+        ['domain', 'area', 'tools'].forEach(function(g){
+            state[g] = 'all';
+            section.querySelectorAll('[data-group="' + g + '"] button').forEach(function(x){
+                x.classList.remove('active');
+            });
+        });
+        applyFilters();
+    });
+
+    toggleBtn.addEventListener('click', function(){
+        filterBox.classList.toggle('open');
+        updateStrips();
     });
 
     prev.addEventListener('click', function(){ track.scrollBy({ left: -stepSize(), behavior: 'smooth' }); });
     next.addEventListener('click', function(){ track.scrollBy({ left: stepSize(), behavior: 'smooth' }); });
     track.addEventListener('scroll', updateDots, { passive: true });
-    window.addEventListener('resize', buildDots);
-    window.addEventListener('load', buildDots);
-    buildDots();
-})();
+    window.addEventListener('resize', function(){ buildDots(); updateStrips(); });
+    window.addEventListener('load', function(){ buildDots(); updateStrips(); });
 
+    applyFilters();
+})();
 
 
 // experience & skills categories
