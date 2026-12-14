@@ -366,3 +366,13 @@ $(document).ready(function(){
 
     order.forEach(function(c){ track.appendChild(c); });
 })();
+
+(function(){
+  function n(f){
+    var el=document.querySelector('.pc-cats [data-filter="'+f+'"] .pc-n');
+    return el?parseInt(el.textContent.replace(/\D/g,''),10):null;
+  }
+  var p=n('project'), c=n('certificate');
+  if(p!==null) document.getElementById('stProj').textContent=p;
+  if(c!==null) document.getElementById('stCert').textContent=c;
+})();

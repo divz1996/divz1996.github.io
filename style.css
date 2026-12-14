@@ -823,8 +823,8 @@ footer span a:hover{
 }
 
 .projects .title{ margin-bottom: 36px; }
-.projects .title::before{ background: #fff; }
-.projects .title::after{ content: "what i built"; background: #111; }
+.projects .title::before{ background: #fff; width: 320px; }
+.projects .title::after{ content: "what i've built & learned"; background: #111; }
 
 .projects .pj-panel{
     position: relative;
@@ -2305,3 +2305,149 @@ footer{
     .xp .xp-more li{ font-size: 14px; }
     .xp .xp-foot{ padding: 12px 16px 16px; }
 }
+
+
+/* ===== Projects & Certs: filter redesign ===== */
+
+/* 1. Stack: Type switch on top, filters + cards below */
+.projects .pc-panel{ grid-template-columns: minmax(0,1fr) !important; gap: 20px; }
+
+/* 2. Type = centred pill switch */
+.projects .pc-side{ display:flex; justify-content:center; }
+.projects .pc-side-title{ display:none; }
+.projects .pc-cats{
+    display:inline-flex; gap:4px; padding:5px;
+    background:#1a1a1a; border:1px solid #333; border-radius:40px;
+}
+.projects .pc-cats button{
+    width:auto; padding:9px 22px; gap:8px; border-radius:30px;
+    font-size:14px; font-weight:500; color:#bbb;
+}
+.projects .pc-cats button:hover{ color:#fff; padding-left:22px; }
+.projects .pc-cats button.active{
+    background:crimson; color:#fff; font-weight:600;
+    box-shadow:0 4px 12px rgba(220,20,60,.4);
+}
+.projects .pc-n{
+    min-width:22px; padding:1px 7px; border-radius:20px;
+    background:rgba(255,255,255,.14); font-size:11px; opacity:1; text-align:center;
+}
+.projects .pc-cats button.active .pc-n{ background:rgba(255,255,255,.28); }
+
+/* 3. Filters in one card, labels aligned */
+.projects .pc-filters{
+    padding:14px 18px; background:rgba(255,255,255,.04);
+    border:1px solid #2c2c2c; border-radius:16px;
+}
+.projects .pc-group{
+    grid-template-columns:110px minmax(0,1fr); gap:12px;
+    margin-bottom:0; padding:8px 0;
+}
+.projects .pc-group + .pc-group{ border-top:1px solid #2a2a2a; }
+.projects .pc-label{
+    font-size:11px; font-weight:600; letter-spacing:1.5px; color:#9a9a9a;
+}
+.projects .pc-label::before{
+    content:""; display:inline-block; width:6px; height:6px; margin-right:8px;
+    border-radius:50%; background:crimson; vertical-align:middle;
+}
+
+/* 4. Chips */
+.projects .pc-filters .pj-row button{
+    padding:5px 14px; font-size:12.5px; color:#ddd;
+    border:1px solid #444; background:#181818;
+}
+.projects .pc-filters .pj-row button:hover{ border-color:crimson; color:#fff; background:#181818; }
+.projects .pc-filters .pj-row button.active{
+    background:crimson; border-color:crimson; color:#fff;
+    box-shadow:0 3px 10px rgba(220,20,60,.35);
+}
+
+/* 5. Count bar */
+.projects .pc-bar{ margin:14px 2px 14px; font-size:13px; color:#aaa; }
+
+/* 6. Mobile */
+@media (max-width:690px){
+    .projects .pc-side{ display:block; }
+    .projects .pc-cats{ display:flex; }
+    .projects .pc-cats button{ flex:1; justify-content:center; padding:9px 10px; }
+    .projects .pc-cats button:hover{ padding-left:10px; }
+    .projects .pc-filters{ padding:10px 12px; }
+    .projects .pc-group{ grid-template-columns:minmax(0,1fr); gap:6px; }
+}
+
+/* ===== Projects v2: colour, fun, structure ===== */
+
+/* Floating colour blobs behind the panel */
+.projects{ position:relative; overflow:hidden; }
+.projects::before,.projects::after{
+    content:""; position:absolute; width:420px; height:420px; border-radius:50%;
+    filter:blur(90px); opacity:.32; z-index:0; pointer-events:none;
+    animation:pjFloat 14s ease-in-out infinite alternate;
+}
+.projects::before{ background:crimson; top:-140px; left:-140px; }
+.projects::after{ background:#4651a8; bottom:-160px; right:-120px; animation-delay:-6s; }
+@keyframes pjFloat{ to{ transform:translate(60px,40px) scale(1.15); } }
+.projects .max-width{ position:relative; z-index:1; }
+@media (prefers-reduced-motion:reduce){
+    .projects::before,.projects::after{ animation:none; }
+}
+
+/* Glass panel */
+.projects .pj-panel{
+    background:
+        radial-gradient(circle at 0 0, rgba(220,20,60,.22), transparent 40%),
+        radial-gradient(circle at 100% 100%, rgba(70,81,168,.28), transparent 45%),
+        rgba(255,255,255,.035);
+    border:1px solid rgba(255,255,255,.12);
+    -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px);
+}
+
+/* Stats strip */
+.pj-stats{ display:flex; justify-content:center; flex-wrap:wrap; gap:12px; margin:0 0 22px; }
+.pj-stat{
+    min-width:120px; padding:10px 20px; text-align:center; border-radius:14px;
+    background:rgba(255,255,255,.05); border:1px solid #2c2c2c;
+}
+.pj-stat b{ display:block; font:600 28px/1.1 Ubuntu,sans-serif; color:#fff; }
+.pj-stat span{ font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:#9a9a9a; }
+.pj-stat:nth-child(1) b{ color:#ff5c7c; }
+.pj-stat:nth-child(2) b{ color:#29d3b0; }
+.pj-stat:nth-child(3) b{ color:#ffc247; }
+.pj-stat:nth-child(4) b{ color:#8b9cff; }
+
+
+
+@media (max-width:690px){
+    .pj-stat{ min-width:calc(50% - 6px); padding:8px 10px; }
+    .pj-stat b{ font-size:24px; }
+}
+
+/* Remove project logos/screenshots, bring back full-colour covers */
+.projects .pj-thumb img{ display:none !important; }
+
+.projects .pj-inner .pj-thumb{
+    height:100px !important;
+    background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.28' stroke-width='3'%3E%3Cpath d='M-10 60 C60 0 120 120 200 70 S340 10 410 80'/%3E%3Cpath d='M-10 130 C70 80 130 190 220 140 S350 90 410 150'/%3E%3Cpath d='M120 -10 C90 60 160 100 130 210'/%3E%3C/g%3E%3C/svg%3E"),
+        linear-gradient(135deg, var(--g1), var(--g2)) !important;
+    background-size:100% 100%, 100% 100% !important;
+    background-repeat:no-repeat !important;
+    background-position:center !important;
+}
+.projects .pj-inner .pj-card{ border:2px solid var(--g1); }
+.projects .pj-inner .pj-card:hover{ border-color:crimson; }
+
+
+/* Projects slider: exactly 4 cards visible on desktop */
+@media (min-width: 992px){
+    .projects .pj-track{ container-type: inline-size; }
+    .projects .pj-inner{ gap: 18px !important; }
+    .projects .pj-inner .pj-card{
+        flex: 0 0 calc((100cqw - 54px) / 4) !important;
+        width: calc((100cqw - 54px) / 4) !important;
+        min-width: 0;
+    }
+}
+
+.projects .pj-win{ display:none !important; }
