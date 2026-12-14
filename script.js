@@ -260,21 +260,23 @@ $(document).ready(function(){
     if(!sec) return;
 
     var cards = [].slice.call(sec.querySelectorAll('.xp-card'));
-    var btns = sec.querySelectorAll('.xp-cats button');
+    var btns = [].slice.call(sec.querySelectorAll('.xp-cats button'));
     var crumb = sec.querySelector('#xpCrumb');
 
     function show(cat, label){
         cards.forEach(function(c){
-            c.classList.toggle('hide', !(cat === 'all' || c.dataset.cat === cat));
+            var ok = (cat === 'all' || c.dataset.cat === cat);
+            c.classList.toggle('hide', !ok);
+            c.style.display = ok ? '' : 'none';
         });
-        crumb.textContent = label;
+        if(crumb) crumb.textContent = label;
     }
 
     btns.forEach(function(b){
         b.addEventListener('click', function(){
             btns.forEach(function(x){ x.classList.remove('active'); });
             b.classList.add('active');
-            show(b.dataset.cat, b.textContent);
+            show(b.dataset.cat, b.textContent.trim());
         });
     });
 
@@ -285,8 +287,10 @@ $(document).ready(function(){
         });
     });
 
-    show('experience', 'Work Experience');
+    var first = sec.querySelector('.xp-cats button.active') || btns[0];
+    if(first) show(first.dataset.cat, first.textContent.trim());
 })();
+
 
 // blogs & videos slider
 (function(){
