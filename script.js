@@ -376,3 +376,45 @@ $(document).ready(function(){
   if(p!==null) document.getElementById('stProj').textContent=p;
   if(c!==null) document.getElementById('stCert').textContent=c;
 })();
+
+// hero featured stack: click a back card to bring it forward, auto-rotate
+(function(){
+    var stack = document.querySelector('.feat');
+    if(!stack) return;
+    var cards = [].slice.call(stack.querySelectorAll('.feat-card'));
+    var paused = false;
+
+    function place(){ cards.forEach(function(c, i){ c.dataset.pos = i; }); }
+
+    cards.forEach(function(c){
+        c.addEventListener('click', function(e){
+            if(c.dataset.pos === '0') return;
+            e.preventDefault();
+            cards.unshift(cards.splice(cards.indexOf(c), 1)[0]);
+            place();
+        });
+    });
+
+    stack.addEventListener('mouseenter', function(){ paused = true; });
+    stack.addEventListener('mouseleave', function(){ paused = false; });
+
+    setInterval(function(){
+        if(paused) return;
+        cards.push(cards.shift());
+        place();
+    }, 6000);
+
+    place();
+})();
+
+// organisations bar: duplicate items for the mobile scroll
+(function(){
+    var ul = document.querySelector('.home .orgs ul');
+    if(!ul) return;
+    [].slice.call(ul.children).forEach(function(li){
+        var c = li.cloneNode(true);
+        c.classList.add('clone');
+        c.setAttribute('aria-hidden', 'true');
+        ul.appendChild(c);
+    });
+})();
