@@ -2934,6 +2934,18 @@ footer{
     .home .feat{ --cw: min(238px, 62.5vw); width: var(--cw); }
 }
 
+/* About section on mobile: photo and text sit a little higher */
+@media (max-width: 947px){
+    .about{ padding: 70px 0 80px; }
+    .about .title{ margin-bottom: 36px; }
+    .about .about-content .left{ margin: 0 auto 32px; }
+}
+@media (max-width: 690px){
+    .about{ padding: 56px 0 70px; }
+    .about .title{ margin-bottom: 30px; }
+}
+
+
 /* ===== Hero v7: mobile text size and gutter ===== */
 @media (max-width: 1100px){
     .home .home-content .text-1{ font-size: 27px; opacity: 1; }
