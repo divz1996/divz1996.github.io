@@ -3011,3 +3011,9 @@ footer{
     .home .home-content .text-2{ font-size: 50px; }
     .home .home-content .text-3{ font-size: 27px; }
 }
+
+/* featured cards: thicker frame around the coloured cover */
+.home .feat-card{ padding: 17px 17px 22px; }
+.home .feat-card h3{ margin: 16px 3px 6px; }
+.home .feat-meta{ margin: 0 3px 16px; }
+.home .feat-card .feat-btn{ margin: 0 3px; }
