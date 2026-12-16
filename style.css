@@ -2451,3 +2451,35 @@ footer{
 }
 
 .projects .pj-win{ display:none !important; }
+
+
+/* Projects heading: transparent tagline with a line on each side */
+.projects .title::after{
+    background: transparent !important;
+    border: 0;
+    border-radius: 0;
+    padding: 5px;
+    font-size: 20px;
+    white-space: nowrap;
+}
+
+.projects .title::before{
+    width: min(520px, 92%);
+    background: linear-gradient(to right,
+        #fff 0, #fff calc(50% - 135px),
+        transparent calc(50% - 135px), transparent calc(50% + 135px),
+        #fff calc(50% + 135px), #fff 100%);
+}
+
+@media (max-width: 690px){
+    .projects .title{ font-size: 30px; }
+    .projects .title::after{ font-size: 15px; }
+    .projects .title::before{
+        width: min(340px, 92%);
+        background: linear-gradient(to right,
+            #fff 0, #fff calc(50% - 105px),
+            transparent calc(50% - 105px), transparent calc(50% + 105px),
+            #fff calc(50% + 105px), #fff 100%);
+    }
+}
+
